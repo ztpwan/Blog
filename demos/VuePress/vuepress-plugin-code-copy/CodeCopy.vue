@@ -1,20 +1,23 @@
+
 <template>
-    <span class="code-copy-btn" @click="copyToClipboard">{{ buttonText }}</span>
+    <span class="code-copy-btn" @click="copyToClipboard">
+        {{ buttonText }}
+    </span>
 </template>
 
 <script>
 export default {
     data() {
         return {
-            buttonText: copybuttonText
+            buttonText: '复制'
         }
     },
     methods: {
-        copyToClipboard(el) {
+        copyToClipboard() {
             this.setClipboard(this.code, this.setText);
         },
         setClipboard(code, cb) {
-            if (navigator.clipboard) {
+            if (typeof navigator !== 'undefined' && navigator.clipboard) {
                 navigator.clipboard.writeText(code).then(
                     cb,
                     () => {}
@@ -30,10 +33,10 @@ export default {
             }
         },
         setText() {
-            this.buttonText = copiedButtonText
+            this.buttonText = '已复制！'
 
             setTimeout(() => {
-                this.buttonText = copybuttonText
+                this.buttonText = '复制'
             }, 1000)
         }
     }
@@ -54,3 +57,4 @@ export default {
     opacity: 1;
 }
 </style>
+
