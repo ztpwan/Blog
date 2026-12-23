@@ -1,15 +1,23 @@
+```markdown
 ---
 home: true
-heroText: 我的技术博客
-tagline: 记录技术、分享经验、持续成长
-actionText: 开始阅读 →
+heroText: 李苒晴学习社
+tagline: 让优质资源触手可及，让合作创造更多价值
+actionText: 开启探索之旅 →
 actionLink: /
 features:
-  - title: 前端技术
-    details: JavaScript、Vue、React、CSS 等技术学习与实践。
-  - title: 技术笔记
-    details: 记录开发过程中遇到的问题和解决方案。
-  - title: 持续成长
-    details: 分享学习心得、开发经验和个人思考。
-footer: Copyright © 2026 李苒晴
+  - title: 资源精选
+    details: 精心整理优质资源、实用软件、学习资料和精品工具，帮助大家快速找到真正有价值的内容。
+
+  - title: 论坛附件代下
+    details: 提供论坛资源附件下载协助，方便用户获取所需资料。请确保下载和使用符合相关平台规则及版权要求。
+
+  - title: 业务合作
+    details: 开放商务合作、项目对接、资源共享与推广合作，欢迎有共同目标的伙伴联系交流。
+
+  - title: 号卡代理跟广告位
+    details: 提供合规号卡代理合作咨询及网站广告位招商，为合作伙伴提供更多展示和推广机会。
+
+footer: 倘大的世界，只希望在学习和探索的道路上伴你左右。 | © 2026 李苒晴学习社
 ---
+```
