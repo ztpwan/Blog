@@ -1,3 +1,4 @@
+---
 home: true
 heroText: 李苒晴学习社
 tagline: 倘大的世界，只希望在学习的道路上伴你左右。
@@ -16,4 +17,3 @@ features:
     details: 提供网站广告展示与推广合作，帮助优质产品和服务获得更多曝光。
 footer: Copyright © 2026 李苒晴学习社
 ---
-
